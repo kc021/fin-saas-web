@@ -10,7 +10,7 @@ export default function LoginPage() {
     const [error, setError] = useState('');
     const [loading, setLoading] = useState(false);
 
-    const API_URL = 'https://fin-saas-kayo.onrender.com'; //
+    const API_URL = 'https://fin-saa-kayo.onrender.com'; //
 
     async function handleLogin(e: React.FormEvent) {
         e.preventDefault();
